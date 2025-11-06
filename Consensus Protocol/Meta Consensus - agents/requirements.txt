@@ -1,0 +1,16 @@
+# Meta Consensus Protocol
+# This component depends on:
+# - component Consensus (CPU/GPU consensus)
+# - component LLM Consensus (LLM agent consensus)
+
+# Core dependencies (minimal - works with standard library)
+# The meta consensus automatically imports and uses the sub-components
+
+# Optional dependencies if you want to extend functionality:
+# - openai>=1.0.0 (for LLM API integration)
+# - anthropic>=0.18.0 (for Anthropic API)
+# - torch>=2.0.0 (for GPU support in component consensus)
+
+# Note: The core meta consensus works with Python 3.8+ standard library.
+# It automatically uses the sub-components if they're available.
+

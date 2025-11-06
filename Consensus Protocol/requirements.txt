@@ -1,0 +1,17 @@
+# Core dependencies
+# The system works with Python 3.8+ standard library
+
+# Optional dependencies for GPU support
+# Uncomment if you need GPU detection:
+# torch>=2.0.0
+# tensorflow>=2.13.0
+
+# Optional dependencies for LLM API integration
+# Uncomment if you want to integrate with actual LLM APIs:
+# openai>=1.0.0
+# anthropic>=0.18.0
+
+# Optional dependencies for advanced features
+# transformers>=4.30.0
+# sentence-transformers>=2.2.0
+
